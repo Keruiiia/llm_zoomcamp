@@ -1,0 +1,14 @@
+.env
+.venv
+.python-version
+*.db
+*.db-shm
+*.db-wal
+*.lock
+ingest.py
+main.py
+note.ipynb
+pyproject.toml
+rag_ingest.ipynb
+rag_helper.py
+__pycache__
